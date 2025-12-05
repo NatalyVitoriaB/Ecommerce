@@ -1,0 +1,87 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #F5F5F5;
+  color: #5D4037;
+  margin: 0;
+}
+
+.header {
+  background-color: #5D4037;
+  color: #F5F5F5;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.hero {
+  background: linear-gradient(90deg, #8D6E63, #5D4037);
+  color: #F5F5F5;
+  padding: 80px 20px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.navbar-custom {
+  background-color: #8D6E63;
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link,
+.navbar-custom .btn-custom {
+  color: #F5F5F5;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .btn-custom:hover {
+  color: #D7CCC8;
+  background-color: #5D4037;
+}
+
+.services .card {
+  background-color: #D7CCC8;
+  color: #5D4037;
+}
+
+.services .card:hover {
+  background-color: #8D6E63;
+  color: #F5F5F5;
+}
+
+.stats .card {
+  background-color: #8D6E63;
+  color: #F5F5F5;
+  text-align: center;
+}
+
+.contact .card {
+  background-color: #D7CCC8;
+  color: #5D4037;
+}
+
+.contact .btn-custom {
+  background-color: #5D4037;
+  color: #F5F5F5;
+  border: none;
+}
+
+.contact .btn-custom:hover {
+  background-color: #8D6E63;
+}
+
+/* Footer */
+.footer {
+  background-color: #5D4037;
+  color: #F5F5F5;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* ================= Footer sempre no final da tela ================= */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* ocupa toda a altura da tela */
+}
+
+.flex-grow-1 {
+  flex: 1; /* faz o conteúdo principal crescer e empurrar o footer para baixo */
+}
